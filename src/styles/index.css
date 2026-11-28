@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-midnight font-sans text-beige antialiased;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  h1, h2, h3 {
+    @apply font-display text-cream;
+  }
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+  :focus-visible {
+    outline: 2px solid #FF7059;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: #FF7059;
+    color: #080F1C;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8 lg:px-12;
+  }
+  /* Subtle glass panel: fine border, faint cream tint, soft shadow */
+  .glass {
+    @apply border border-cream/10 bg-cream/[0.04] backdrop-blur-md;
+    box-shadow: 0 20px 50px -25px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(245, 230, 208, 0.06);
+  }
+  .label-mono {
+    @apply font-mono text-[0.7rem] tracking-[0.14em] text-beige/80;
+  }
+}
+
+/* Ambient background: navy dominates; warm cream light pools behind the portrait and at the page foot */
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(60rem 42rem at 82% 12%, rgba(245, 230, 208, 0.22), transparent 62%),
+    radial-gradient(38rem 30rem at 92% 30%, rgba(216, 195, 168, 0.10), transparent 70%),
+    radial-gradient(50rem 36rem at 10% 105%, rgba(245, 230, 208, 0.12), transparent 65%),
+    radial-gradient(40rem 40rem at 0% 0%, rgba(17, 28, 45, 0.9), transparent 70%),
+    linear-gradient(180deg, #080F1C 0%, #0b1424 55%, #111C2D 100%);
+}
