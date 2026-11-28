@@ -6,9 +6,9 @@ export const site = {
   intro:
     'I turn ideas into functional digital experiences, combining thoughtful design, clean code, and the power of AI.',
   // Set to a real path (e.g. '/resume.pdf' placed in /public) when your resume is ready.
-  resumeUrl: '../../public/resume.pdf',
+  resumeUrl: '/resume.pdf',
   // Set to a real image path (e.g. '/images/portrait.jpg') to replace the placeholder.
-  portraitSrc: '../../public/images/portrait.jpeg'
+  portraitSrc: '/images/portrait.jpeg'
 };
 
 export const navLinks = [
