@@ -220,7 +220,7 @@ export const projects = [
     },
   ],
 
-  liveUrl: 'https://projectly-e8ak.onrender.com',
+  liveUrl: 'https://projectly-plum.vercel.app/',
   githubUrl: 'https://github.com/jiyad-shaikh/Projectly',
 },
 
