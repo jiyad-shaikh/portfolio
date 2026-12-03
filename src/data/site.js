@@ -6,7 +6,7 @@ export const site = {
   intro:
     'I turn ideas into functional digital experiences, combining thoughtful design, clean code, and the power of AI.',
   // Set to a real path (e.g. '/resume.pdf' placed in /public) when your resume is ready.
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/Jiyad_Shaikh_Resume.pdf',
   // Set to a real image path (e.g. '/images/portrait.jpg') to replace the placeholder.
   portraitSrc: '/images/portrait.jpeg'
 };
